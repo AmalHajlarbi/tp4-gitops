@@ -6,7 +6,7 @@ metadata:
     app: nginx-demo
 spec:
   replicas: 2
-  progressDeadlineSeconds: 60
+  progressDeadlineSeconds: 30
   selector:
     matchLabels:
       app: nginx-demo
